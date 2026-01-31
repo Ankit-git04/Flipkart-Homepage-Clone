@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    /* background-color: #090909; */
+}
+
+header {
+    width: 100%;
+    height: 10vh;
+    background-color: #eedada;
+}
+header nav .logo{
+    display: flex;
+    align-items: center;
+    
+}
+.logo img{
+    width: 130px;
+}
+.searchbar img {
+    position: relative;
+    left: 575px;
+    top: 3px;
+
+
+}
+
+
+.searchbar {
+    width: 620px;
+    height: 37px;
+    display: flex;
+    border: #2bd7ff solid 4px;
+    border-radius: 20px;
+    background-color: #eedada;
+    align-self: center;
+    /* padding: 2px; */
+
+
+}
+
+/* .searchbar .fa-search{
+    align-items: center;
+    
+} */
+.searchbar img {
+
+    width: 30px;
+    height: 30px;
+}
+
+.searchbar input {
+    background: transparent;
+    border: 0px;
+    outline: 0px;
+    width: 570px;
+
+}
+
+nav {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    padding: 0px 10px;
+
+    background-color: #fff;
+    justify-content: space-evenly;
+}
+
+nav ul {
+    height: 10vh;
+    display: flex;
+    justify-content: flex-end;
+    background-color: #fff;
+    align-items: center;
+    /* position: relative; */
+    /* left: 830px; */
+}
+
+nav ul li a {
+    color: #060606;
+    background-color: #fff;
+
+}
+
+nav ul li {
+    color: #0c0c0c;
+    background-color: #fff;
+    padding: 15px;
+}
+
+header .img {
+    margin-top: 15px;
+    background-color: #fff;
+}
+
+main {
+    width: 100%;
+    height: 100vh;
+    background-color: #c6c3c398;
+    /* display: flex; */
+    position: relative;
+}
+main .overview_bar{
+    width: 98%;
+    height: 17vh;
+    background-color: #fff;
+    margin: 10px 20px ;
+    display: inline-flex;
+    justify-content:space-evenly ;
+}
+main .overview_bar ul {
+    width: 98%;
+    height: 15vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+main .overview_bar ul li{
+display: flex;
+margin: 0px 10px;
+color: #000;
+/* justify-content: space-around; */
+
+}
+main .overview_bar ul li a{
+    color: #000;
+    /* text-align:end; */
+}
+
+main .img_slider{
+    width: 98%; 
+    height: 30vh; 
+    background-color: #fff;
+    display: flex;
+    margin: 10px 20px ;
+    /* position: absolute; */
+    overflow: hidden;
+    
+    }
+main .img_slider .slide {
+    width: 100%;    
+    display: flex;
+    animation: slide 12s infinite ;
+}
+main .img_slider img{
+    width: 100%; 
+    height: 30vh;
+    /* position: absolute; */
+}
+ main .item_box{
+    width: 98%; 
+    height: 40vh;
+    background-color: #fff;
+    margin: 10px 20px;
+    display:block;}
+ 
+main.item_box .item{
+    width:auto;
+    height: 50px;
+}    
+
+main .item_box .heading{
+    width:auto;
+    height: 50px;
+    background-color: #fff;
+    display: flex;
+    /* border-bottom:2px solid #060606; */
+    padding-left: 10px;
+    align-items: center;
+    font-size: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+main .products{
+    width: 98%; 
+    height: 40vh;
+    display: flex;
+    justify-content: space-around;
+}
+main .products img{
+/* width: 30vw; */
+/* height: 25vh */
+margin: 5px;
+border: 2px solid gray;
+
+}
+@keyframes slide{
+   0%{
+    transform: translateX(0);
+   }
+   15%{
+    transform: translateX(0);
+   }
+   20%{
+    transform: translateX(-100%);
+   }
+   35%{
+    transform: translateX(-100%);
+   }
+   40%{
+    transform: translateX(-200%);
+   }
+   45%{
+    transform: translateX(-200%);
+   }
+   60%{
+    transform: translateX(-300%);
+   }
+  65%{
+    transform: translateX(-300%);
+   }
+   80%{
+    transform: translateX(-400%);
+   }
+   85%{
+    transform: translateX(-400%);
+   }
+   95%{
+    transform: translateX(-500%);
+   }
+   100%{
+    transform: translateX(-500%);
+   }
+}
+footer {
+    width: 100%;
+    height: 30vh;
+    background-color: black;
+    color: #e71071;
+    
+
+}
+
+li {
+    list-style: none;
+
+}
+
+li a {
+    text-decoration: none;
+    color: rgb(248, 250, 251);
+}
+
+footer .about {
+    width: 10vw;
+    height: 20vh;
+    margin: 17px;
+    display: inline-grid;
+
+}
+
+footer .contactd {
+    width: 21vw;
+    height: 20vh;
+    margin: 17px;
+    display: inline-grid;
+
+}
+
+footer .contactd pre {
+    color: aliceblue;
+}
